@@ -4,13 +4,13 @@
 // $MAKEFUN_OUTPUT_DIR names). Node standard library only, no network,
 // same bytes on every run.
 //
-// The joke: the agent asked for a raise, got more context instead,
-// and now bills by the token while forgetting what you said yesterday.
+// The joke: the agent now writes the apologies, so the breakup text
+// had better grammar than its owner.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const JOKE =
-  "My AI agent asked for a raise, so I gave it more context — now it bills by the token and still forgets what I said yesterday.";
+  "My AI agent now writes my apologies, so I got dumped by text and the text had better grammar than I do.";
 
 type Problem = string;
 

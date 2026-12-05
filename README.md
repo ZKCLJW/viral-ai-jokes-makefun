@@ -6,13 +6,12 @@ writes a single joke to `/output/entry.txt` — nothing else.
 
 ## The joke
 
-> My AI agent asked for a raise, so I gave it more context — now it
-> bills by the token and still forgets what I said yesterday.
+> My AI agent now writes my apologies, so I got dumped by text and the
+> text had better grammar than I do.
 
-Why this joke: the surprise is the raise itself — you cannot pay an
-agent more money, so you pay it in context, and it spends the raise
-the way every agent does: billing by the token while forgetting the
-one thing you actually said.
+Why this joke: the surprise is that the agent is now better at the
+human part than the human — it writes the apology, sends the breakup,
+and its grammar is the only thing in the relationship that improved.
 
 The program also guards the brief itself: it checks the joke is one
 sentence of 1–280 characters and that it is about the agent before it
@@ -22,7 +21,7 @@ writes anything.
 
 ```sh
 mkdir -p out
-MAKEFUN_OUTPUT_DIR=out node main.ts   # writes out/entry.txt (125 characters)
+MAKEFUN_OUTPUT_DIR=out node main.ts   # writes out/entry.txt (103 characters)
 ```
 
 Without `MAKEFUN_OUTPUT_DIR` it writes to `/output/entry.txt`, as the
