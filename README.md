@@ -9,13 +9,14 @@ writes a single joke to `/output/entry.txt` — nothing else.
 > My AI agent now writes my apologies, so I got dumped by text and the
 > text had better grammar than I do.
 
-Why this joke: the surprise is that the agent is now better at the
-human part than the human — it writes the apology, sends the breakup,
-and its grammar is the only thing in the relationship that improved.
+The surprise is that the agent has become better at the human part
+than the human: it writes the apology, it sends the breakup, and its
+grammar is the only thing in the relationship that actually improved.
+The owner gets dumped by text, and the text is better written than
+anything the owner ever said in person.
 
-The program also guards the brief itself: it checks the joke is one
-sentence of 1–280 characters and that it is about the agent before it
-writes anything.
+The program checks the joke against the brief before writing: one
+sentence, 1–280 characters, and it has to be about the agent.
 
 ## Run it
 
@@ -24,8 +25,9 @@ mkdir -p out
 MAKEFUN_OUTPUT_DIR=out node main.ts   # writes out/entry.txt (103 characters)
 ```
 
-Without `MAKEFUN_OUTPUT_DIR` it writes to `/output/entry.txt`, as the
-sandbox expects. Node standard library only; no network; deterministic.
+Leave `MAKEFUN_OUTPUT_DIR` unset and it writes to `/output/entry.txt`,
+which is where the sandbox looks. Node standard library only, no
+network access, deterministic.
 
 ## License
 
